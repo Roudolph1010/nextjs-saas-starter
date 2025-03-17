@@ -1,12 +1,10 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import { LoginForm } from "@/components/forms/login-form";
-import { buttonVariants } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Login",
-  description: "Login to your account",
+  title: "Login - Pulse by Factostack",
+  description: "Login to your Pulse account to manage your business operations efficiently",
 };
 
 export default function LoginPage() {
@@ -34,7 +32,19 @@ export default function LoginPage() {
             <p className="text-lg">
               Streamline your business operations with our comprehensive business management solution.
             </p>
+            <p className="text-sm text-muted-foreground">
+              Part of the Factostack ecosystem - Empowering businesses with modern solutions
+            </p>
           </blockquote>
+          <div className="mt-8">
+            <Link 
+              href="https://factostack.com" 
+              target="_blank"
+              className="text-sm text-muted-foreground hover:text-white transition-colors"
+            >
+              Visit Factostack.com →
+            </Link>
+          </div>
         </div>
       </div>
       <div className="lg:p-8">
@@ -44,21 +54,30 @@ export default function LoginPage() {
               Welcome back
             </h1>
             <p className="text-sm text-muted-foreground">
-              Enter your email to sign in to your account
+              Sign in to your Pulse account to access your business dashboard
             </p>
           </div>
           <LoginForm />
           <p className="px-8 text-center text-sm text-muted-foreground">
+            Don't have an account?{" "}
+            <Link
+              href="/signup"
+              className="underline underline-offset-4 hover:text-primary"
+            >
+              Sign up
+            </Link>
+          </p>
+          <p className="px-8 text-center text-sm text-muted-foreground">
             By clicking continue, you agree to our{" "}
             <Link
-              href="/terms"
+              href="https://factostack.com/terms"
               className="underline underline-offset-4 hover:text-primary"
             >
               Terms of Service
             </Link>{" "}
             and{" "}
             <Link
-              href="/privacy"
+              href="https://factostack.com/privacy"
               className="underline underline-offset-4 hover:text-primary"
             >
               Privacy Policy
