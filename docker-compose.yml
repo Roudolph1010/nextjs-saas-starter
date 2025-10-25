@@ -2,7 +2,7 @@ version: '3'
 
 services:
   app:
-    container_name: saas_db-inventory
+    container_name: saas-app
     build:
       context: .
       dockerfile: Dockerfile
