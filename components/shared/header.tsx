@@ -14,7 +14,7 @@ interface HeaderProps {
 export function Header({ toggleSidebar }: HeaderProps) {
   const router = useRouter();
   const [userName, setUserName] = useState("User");
-  const [companyName, setCompanyName] = useState("FactoStack");
+  const [companyName, setCompanyName] = useState("saas_db");
   const [showDropdown, setShowDropdown] = useState(false);
 
   useEffect(() => {
@@ -31,7 +31,7 @@ export function Header({ toggleSidebar }: HeaderProps) {
             const companyResponse = await fetch(`/api/v1/companies/${data.user.companyId}`);
             if (companyResponse.ok) {
               const companyData = await companyResponse.json();
-              setCompanyName(companyData.company?.name || "FactoStack");
+              setCompanyName(companyData.company?.name || "saas_db");
             }
           }
         }
@@ -80,7 +80,7 @@ export function Header({ toggleSidebar }: HeaderProps) {
           <div className="flex items-center gap-2">
             <Image
               src="/logo.svg"
-              alt="FactoStack Logo"
+              alt="saas_db Logo"
               width={32}
               height={32}
               className="dark:invert"

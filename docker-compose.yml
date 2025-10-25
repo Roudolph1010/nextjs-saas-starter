@@ -2,7 +2,7 @@ version: '3'
 
 services:
   app:
-    container_name: factostack-inventory
+    container_name: saas_db-inventory
     build:
       context: .
       dockerfile: Dockerfile
@@ -15,12 +15,12 @@ services:
       - JWT_SECRET=${JWT_SECRET}
       # Add other environment variables your application needs
     networks:
-      - factostack-network
+      - saas-network
     depends_on:
       - db
 
   db:
-    container_name: factostack-db
+    container_name: saas-db
     image: postgres:15-alpine
     restart: always
     ports:
@@ -28,11 +28,11 @@ services:
     environment:
       - POSTGRES_USER=${POSTGRES_USER:-postgres}
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-postgres}
-      - POSTGRES_DB=${POSTGRES_DB:-factostack}
+      - POSTGRES_DB=${POSTGRES_DB:-saas_db}
     volumes:
       - postgres_data:/var/lib/postgresql/data
     networks:
-      - factostack-network
+      - saas-network
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres"]
       interval: 10s
@@ -40,7 +40,7 @@ services:
       retries: 5
 
 networks:
-  factostack-network:
+  saas-network:
     driver: bridge
 
 volumes:

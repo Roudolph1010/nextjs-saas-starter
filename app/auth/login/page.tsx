@@ -54,7 +54,7 @@ export default function LoginPage() {
           <Link href="/">
             <Image
               src="/logo.svg" // Replace with your logo
-              alt="FactoStack Logo"
+              alt="saas_db Logo"
               width={200}
               height={80}
               className="mx-auto h-24 w-auto"

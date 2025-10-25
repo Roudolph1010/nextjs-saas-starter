@@ -55,7 +55,7 @@ export default function RegisterPage() {
           <Link href="/">
             <Image
               src="/logo.svg" // Replace with your logo
-              alt="FactoStack Logo"
+              alt="saas_db Logo"
               width={100}
               height={80}
               className="mx-auto h-24 w-auto"

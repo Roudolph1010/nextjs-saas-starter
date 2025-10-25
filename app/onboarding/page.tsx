@@ -322,7 +322,7 @@ export default function OnboardingPage() {
 
   // Content for full onboarding flow
   const fullOnboardingTitle = "Set up your company";
-  const fullOnboardingDescription = "Complete your profile to get started with FactoStack";
+  const fullOnboardingDescription = "Complete your profile to get started with saas_db";
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-background px-4 py-12">
@@ -331,7 +331,7 @@ export default function OnboardingPage() {
           <Link href="/">
             <Image
               src="/logo.svg"
-              alt="FactoStack Logo"
+              alt="saas_db Logo"
               width={200}
               height={80}
               className="mx-auto h-24 w-auto"

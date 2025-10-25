@@ -121,7 +121,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     <div className="border-t border-sidebar-border p-4">
                         {!collapsed && (
                             <div className="text-xs text-sidebar-foreground opacity-70">
-                                © {new Date().getFullYear()} FactoStack
+                                © {new Date().getFullYear()} saas_db
                             </div>
                         )}
                     </div>

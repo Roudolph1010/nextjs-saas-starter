@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Inventory Management System",
-  description: "Manage your inventory efficiently with our comprehensive system by Factostack.",
+  description: "Manage your inventory efficiently with our comprehensive system by saas_db.",
 };
 
 export default function RootLayout({
